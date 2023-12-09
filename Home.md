@@ -13,4 +13,45 @@
 
 > **상단에 연습번호, 작업번호, 항목 번호를 확인하세요.**
 
-[랩 01: Azure Boards를 사용하여 Agile 계획 및 포트폴리오 관리](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/wiki/%EB%9E%A9-01:-Azure-Platform-as-a-Service-%EC%A0%9C%ED%92%88%EC%97%90%EC%84%9C-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B9%8C%EB%93%9C)
+[Azure Boards를 사용하여 Agile 계획 및 포트폴리오 관리](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M01_L01_Agile_Planning_and_Portfolio_Management_with_Azure_Boards)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[에이전트 풀 구성 및 파이프라인 스타일 이해](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M03_L03_Configuring_Agent_Pools_and_Understanding_Pipeline_Styles)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
+[Azure Repos에서 Git을 사용하여 버전 제어](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/wiki/AZ400_M02_L02_Version_Controlling_with_Git_in_Azure_Repos)
+
