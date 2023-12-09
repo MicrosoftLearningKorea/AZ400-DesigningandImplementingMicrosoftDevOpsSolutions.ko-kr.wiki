@@ -1,4 +1,4 @@
-# [Azure Boards를 사용하여 Agile 계획 및 포트폴리오 관리]
+# Azure Boards를 사용하여 Agile 계획 및 포트폴리오 관리
 
 # 지시사항
 * 클라우드셀
