@@ -21,4 +21,17 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/342bb4d6-36b6-4a2e-82c8-a29cceab7836)
 
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/d2a54395-f838-4df4-8ae5-59147b7c33df)
+
+# 연습2 - 작업3 - 2번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/ed25c47f-014b-4876-bf5f-f6e2b18c2eb0)
+
+
+
+
+
+
+
+
 
