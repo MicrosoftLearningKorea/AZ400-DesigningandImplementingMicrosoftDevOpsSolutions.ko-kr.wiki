@@ -25,8 +25,7 @@
 
 # 연습2 - 작업3 - 2번
 
-![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/ed25c47f-014b-4876-bf5f-f6e2b18c2eb0)
-
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/f8376b1a-70d5-40ec-a2a4-566aa034d9f4)
 
 
 
