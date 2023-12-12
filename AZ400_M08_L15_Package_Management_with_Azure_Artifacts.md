@@ -21,3 +21,8 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/b736bab0-089e-44c3-9a39-bad0ad2be02f)
 
+
+# 연습1 - 작업4 - 1번
+* 버전까지 꼭 찝어서 경로를 잘 확인하고 실행할것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/2dc02415-a25d-4ba0-b2fc-8742c4cd3d4c)
