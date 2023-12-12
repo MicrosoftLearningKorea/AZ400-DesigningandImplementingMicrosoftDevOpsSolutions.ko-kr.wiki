@@ -6,9 +6,9 @@
 
 
 # 연습1 - 작업2 - 16번
-> .\nuget.exe pack ./EShopOnWeb.Shared.csproj
-> 대신에 아래 구문 쓸 것.
-> dotnet pack ./EShopOnWeb.Shared.csproj 
+> .\nuget.exe pack ./EShopOnWeb.Shared.csproj   
+> 대신에 아래 구문 쓸 것.   
+> dotnet pack ./EShopOnWeb.Shared.csproj    
 
 
 
