@@ -6,13 +6,15 @@
 
 
 # 연습1 - 작업2 - 16번
-> .\nuget.exe pack ./EShopOnWeb.Shared.csproj   
-> 대신에 아래 구문 쓸 것.   
-> dotnet pack ./EShopOnWeb.Shared.csproj    
+* .\nuget.exe pack ./EShopOnWeb.Shared.csproj   
+* 대신에 아래 구문 쓸 것.   
+* dotnet pack ./EShopOnWeb.Shared.csproj    
 
 
 
-# 연습1 - 작업2 - 16번
-
+# 연습1 - 작업3 - 1번
+* 아래와 같은 오류가 난다면, "-ExcludeVersion"를 제외하고 실행할 것.
+> .\nuget install HelloWorld -ExcludeVersion  
+> .\nuget install HelloWorld    <-- 이렇게 실행
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/b736bab0-089e-44c3-9a39-bad0ad2be02f)
 
