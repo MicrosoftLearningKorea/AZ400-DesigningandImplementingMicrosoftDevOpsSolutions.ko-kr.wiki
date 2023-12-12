@@ -9,16 +9,6 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/4f35ccd2-3a8e-44b0-a648-1013b16aa65d)
 
-
-
-
-# 연습1 - 작업2 - 16번
-* .\nuget.exe pack ./EShopOnWeb.Shared.csproj   
-* 대신에 아래 구문 쓸 것.   
-* dotnet pack ./EShopOnWeb.Shared.csproj    
-
-
-
 # 연습1 - 작업3 - 1번
 * 아래와 같은 오류가 난다면, "-ExcludeVersion"를 제외하고 실행할 것.
 > .\nuget install HelloWorld -ExcludeVersion  
