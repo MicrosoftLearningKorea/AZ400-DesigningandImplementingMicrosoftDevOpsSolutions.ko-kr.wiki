@@ -15,6 +15,9 @@
 # 연습1 - 작업3 - 1번
 * 아래와 같은 오류가 난다면, "-ExcludeVersion"를 제외하고 실행할 것.
 > .\nuget install HelloWorld -ExcludeVersion  
-> .\nuget install HelloWorld    <-- 이렇게 실행
+> .\nuget install HelloWorld    <-- 이렇게 실행   
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/f846d97f-6487-4b4d-b55b-487c36bb4286)   
+
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/b736bab0-089e-44c3-9a39-bad0ad2be02f)
 
