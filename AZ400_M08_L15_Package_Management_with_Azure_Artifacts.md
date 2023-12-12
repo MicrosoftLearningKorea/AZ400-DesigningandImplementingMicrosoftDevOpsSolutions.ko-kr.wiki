@@ -25,7 +25,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/2689e37c-8321-49b4-8a8a-376083ebbc3b)
 
 
-# 연습1 - 작업4 - 1번~8qjs
+# 연습1 - 작업4 - 1번~8번
 
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/c04ef849-176c-418b-be68-58759019d6a0)
