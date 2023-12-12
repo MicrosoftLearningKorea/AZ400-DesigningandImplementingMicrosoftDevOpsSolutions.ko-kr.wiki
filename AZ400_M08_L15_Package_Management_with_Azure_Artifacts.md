@@ -23,3 +23,22 @@
 * 버전까지 꼭 찝어서 경로를 잘 확인하고 실행할것.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/2689e37c-8321-49b4-8a8a-376083ebbc3b)
+
+
+# 연습1 - 작업4 - 1번~8qjs
+
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/c04ef849-176c-418b-be68-58759019d6a0)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/36594ba5-696e-4f3c-afa0-d4c164402544)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/5a5edf9f-bf9f-4dd4-b0de-2959ef95108d)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/a13a65cd-0c11-4b0a-aaef-b3b44b838093)
+
+
+
+
+
+
+
