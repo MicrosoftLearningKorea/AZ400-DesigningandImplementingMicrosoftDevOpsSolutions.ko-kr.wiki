@@ -16,4 +16,8 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/c5948587-f098-4686-a868-10b7b037ceaf)
 
 
+# 연습1 - 작업3 - 3번 ~ 5번
+* 만약 key vault 가 목록에 나타나지 않는다면,,, 해결하려 하지 말고, 스텝을 넘어간다.(다음과정은 따라하기만 하도록 한다.)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/8362b971-be02-4977-817c-d2b82951fdf8)
 
