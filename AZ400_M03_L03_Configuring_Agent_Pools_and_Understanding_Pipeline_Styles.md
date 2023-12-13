@@ -16,3 +16,9 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/fa09fa7d-58d2-440b-a848-530469c67ec5)
 
+# 연습2 - 작업1 - 21번
+* 탭을 잘 맞춰서 업데이트 할것.   
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/b08984ae-796b-45d1-bcf4-db170b900eac)
+
+
+
