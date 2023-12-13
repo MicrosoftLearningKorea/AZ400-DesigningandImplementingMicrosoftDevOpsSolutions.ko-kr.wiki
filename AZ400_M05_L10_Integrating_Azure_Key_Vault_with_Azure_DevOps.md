@@ -24,5 +24,5 @@
 
 
 # 연습1 - 작업4 - 4번
-
+* 이전 스텝에서 "Variables group"을 생성하지 못했다면 오류 발생.(현재 넘어갈것)
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/6135d453-367d-4293-b02b-d060dd8abbc9)
