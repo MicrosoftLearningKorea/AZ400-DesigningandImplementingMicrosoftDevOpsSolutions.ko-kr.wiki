@@ -17,12 +17,16 @@
 
 
 # 연습1 - 작업3 - 3번 ~ 5번
-* 만약 key vault 가 목록에 나타나지 않는다면,,, 해결하려 하지 말고, 스텝을 넘어간다.(다음과정은 따라하기만 하도록 한다.)
-* key vault가 나오지 않으면 진행불가(버그)
+* key valut 목록이 아래처럼 늦게 나올수 있음.
+* 만약 key vault 가 목록에 늦게 나온다면,, 기다리지말고 스텝을 넘어간다.(시간이 소요될수 있음. 다음과정은 따라하기만 하도록 한다.)
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/8362b971-be02-4977-817c-d2b82951fdf8)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/1e3c4eb2-26e3-4ac5-94b8-f3531a101603)
+
 
 
 # 연습1 - 작업4 - 4번
 * 이전 스텝에서 "Variables group"을 생성하지 못했다면 오류 발생.(현재 넘어갈것)
+* 생성되었다면 정상 진행 완료
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/6135d453-367d-4293-b02b-d060dd8abbc9)
