@@ -1,11 +1,12 @@
 # SonarCloud 및 Azure DevOps를 사용하여 기술 부채 관리
 
-# 지시사항
-* 클라우드셀
-* 미국동부지역으로 생성
-* 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
+# 연습1 - 작업3 - 7번
 
-# 연습1 - 작업3
-* 블라블라
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/3b0501d6-ad51-472f-86a6-e4bcee5c99f2)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/71788834-12c5-4555-92ba-e52d02ab1401)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/6582e35b-340b-4c44-a5db-dfeab3a26f5c)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/3ec95209-94e4-44d1-aa45-614e1de26271)
 
