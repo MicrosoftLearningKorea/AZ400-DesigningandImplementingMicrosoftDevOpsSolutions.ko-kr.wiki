@@ -1,11 +1,7 @@
 # 에이전트 풀 구성 및 파이프라인 스타일 이해
 
-# 지시사항
-* 클라우드셀
-* 미국동부지역으로 생성
-* 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
+# 연습2 - 작업1 - 1번
+* 빌드에이전트를 구성할 PC를 가능하면 실습머신으로 구성한다. (필요한 소프트웨어가 다 설치된 PC여야한다)
 
-# 연습1 - 작업3
-* 블라블라
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/0b3ae08f-2312-49f7-af2d-3e7027946564)
 
