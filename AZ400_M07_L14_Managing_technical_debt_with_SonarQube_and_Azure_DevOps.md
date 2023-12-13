@@ -29,3 +29,7 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/948e148d-a6fb-41c8-bee0-506cea532897)
 
+
+# 연습3 - 작업1 - 2번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/bea64239-1945-43f0-840a-7b538e16069b)
