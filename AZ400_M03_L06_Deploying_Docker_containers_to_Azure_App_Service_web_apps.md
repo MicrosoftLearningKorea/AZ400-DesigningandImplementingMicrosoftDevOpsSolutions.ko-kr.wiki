@@ -16,5 +16,10 @@
 
 
 # 연습2 - 작업2 - 7번
+* CI와 마찬가지로 permission요구가 있으면 (2번째,3번째 그림) permit한다.   
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/be58849c-4385-4c99-a68f-b70ebe4a708d)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/89603e9c-d7e8-42e9-ab6f-ad59d9456385)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/ca272970-d958-497d-ae84-13e8259484f8)
