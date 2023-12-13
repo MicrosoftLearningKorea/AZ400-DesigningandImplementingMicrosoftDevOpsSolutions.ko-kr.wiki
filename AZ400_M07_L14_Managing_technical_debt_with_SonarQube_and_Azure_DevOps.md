@@ -24,4 +24,8 @@
 
 
 
+# 연습1 - 작업3(파이프라인 결과 확인) - 4번
+* 해당 설정은 sonar프로젝트를 생성할때 이미 했음. 넘어가도 됨.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/948e148d-a6fb-41c8-bee0-506cea532897)
 
