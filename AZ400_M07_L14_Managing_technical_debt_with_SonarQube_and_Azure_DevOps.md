@@ -1,6 +1,6 @@
 # SonarCloud 및 Azure DevOps를 사용하여 기술 부채 관리
 
-# 연습1 - 작업3 - 7번
+# 연습1 - 작업3 - 7번 ~ 11번
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/3b0501d6-ad51-472f-86a6-e4bcee5c99f2)
 
@@ -9,4 +9,6 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/6582e35b-340b-4c44-a5db-dfeab3a26f5c)
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/3ec95209-94e4-44d1-aa45-614e1de26271)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/720baa26-3bfa-4d65-ba19-3dd37398a017)
 
