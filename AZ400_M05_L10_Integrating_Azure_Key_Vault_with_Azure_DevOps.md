@@ -29,7 +29,9 @@
 # 연습1 - 작업4 - 4번
 * 이전 스텝에서 "Variables group"을 생성하지 못했다면 오류 발생.(현재 넘어갈것)
 * 생성되었다면 정상 진행 완료
-![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/6135d453-367d-4293-b02b-d060dd8abbc9)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/14bd2b1f-a995-43d2-9561-6658eca95b70)
+
 
 # 연습1 - 작업4 - 6번
 * Permit을 요구하면 permit할것.
