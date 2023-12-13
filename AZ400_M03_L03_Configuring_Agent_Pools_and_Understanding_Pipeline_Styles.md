@@ -5,3 +5,14 @@
 * 필요한 소프트웨어가 다 설치된 PC여야한다   
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/db6d4ab7-f94d-4ebd-abfb-6f2c0bb23122)
+
+
+# 연습2 - 작업1 - 1번(2번째)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/f493f1cd-9964-4e82-8a91-b9090fee008c)
+
+# 연습2 - 작업1 - 12번
+* 실습가이드에 있는 스크립트 쓰지 말고 Azure DevOps에서 생성된 스크립트를 복사해서 실행할것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/fa09fa7d-58d2-440b-a848-530469c67ec5)
+
