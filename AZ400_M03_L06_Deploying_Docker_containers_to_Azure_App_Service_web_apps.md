@@ -29,14 +29,15 @@
 * scope 관련 애러가 남, 아래 구문을 바꾸어서 실행할것.  
 * ACR이름을 생성된 이름으로 수정할것.
 
-> spId=$(az ad sp list --display-name sp-az400-azdo --query "[].id" --output tsv)
-> echo $spId
-> roleName=$(az role definition list --name "User Access Administrator" --query "[0].name" --output tsv)
-> echo $roleName
-> acrId=$(az acr show --name cr6bz2buhdoj2ea --query id --output tsv)
-> echo $acrId
+> spId=$(az ad sp list --display-name sp-az400-azdo --query "[].id" --output tsv)   
+> echo $spId   
+> roleName=$(az role definition list --name "User Access Administrator" --query "[0].name" --output tsv)   
+> echo $roleName   
+> acrId=$(az acr show --name cr6bz2buhdoj2ea --query id --output tsv)   
+> echo $acrId   
 
-> az role assignment create --assignee $spId --role $roleName --scope $acrId
+> az role assignment create --assignee $spId --role $roleName --scope $acrId   
+
 
 
 
