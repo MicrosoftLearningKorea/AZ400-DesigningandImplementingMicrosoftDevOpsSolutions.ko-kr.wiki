@@ -15,4 +15,13 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/c33ff884-73a4-4174-ba6f-57f0e6cee8d1)
 
 
+# 연습1 - 작업3 - 18번
+* Sonar에서 생성된 값을 복사해서 업데이트 한다.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/810fe67d-e4b7-432c-9479-15a99639bb15)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/65faf0ca-1cf9-4ec4-b0cb-81a2a2826f56)
+
+
+
 
