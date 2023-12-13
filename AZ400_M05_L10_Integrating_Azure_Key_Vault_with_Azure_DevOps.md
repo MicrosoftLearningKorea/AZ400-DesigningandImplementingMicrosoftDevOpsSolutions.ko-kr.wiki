@@ -1,11 +1,6 @@
 # Azure DevOps와 Azure Key Vault 통합
 
-# 지시사항
-* 클라우드셀
-* 미국동부지역으로 생성
-* 향후 필요한 리소스 그룹은 이미 만들어져 있으니,, 리소스 그룹 만드는것은 모두 무시해도 좋음. 기존에 생성된 것 사용할것
-![image](https://github.com/MicrosoftLearningKorea/AZ-204-DevelopingSolutionsforMicrosoftAzure.ko-kr/assets/24690076/2a5bfa4b-1ead-4def-8382-4d9e4ec559f8)
+# 연습1 - 작업2 - 4번
+* 아래 그림 참고   
 
-# 연습1 - 작업3
-* 블라블라
-
+![image](https://github.com/MicrosoftLearningKorea/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions.ko-kr/assets/24690076/dd46dadb-8b62-4afe-8aba-dae1db38fd22)
